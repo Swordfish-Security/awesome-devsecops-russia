@@ -40,6 +40,7 @@
    * [Безопасность AWS](#безопасность-aws)
    * [Безопасность GCP](#безопасность-gcp)
    * [Другие общие подборки по DevSecOps инструментам](#другие-общие-подборки-по-devsecops-инструментам)
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 ## Каналы
 * [DevSecOps Wine](https://t.me/sec_devops)
