@@ -456,6 +456,7 @@
 * [gke-auditor](https://github.com/google/gke-auditor)
 
 ### Другие общие подборки по DevSecOps инструментам
+- [CIAM vendor comparisons](https://ciam.wiki/comparisons) — Head-to-head comparisons of CIAM/auth vendors (Auth0, Okta, Stytch, WorkOS, Keycloak, and more).
 * [My Arsenal of Cloud Native (Security) Tools by MARCO LANCINI](https://www.marcolancini.it/2018/blog-arsenal-cloud-native-security-tools/)
 * [Security along the Container-based SDLC](https://holisticsecurity.io/2020/02/10/security-along-the-container-based-sdlc)
 * [DevSecOps / Awesome DevSecOps](https://github.com/devsecops/awesome-devsecops)
