@@ -214,6 +214,7 @@
 * [w3af](https://github.com/andresriancho/w3af)
 * [nikto](https://github.com/sullo/nikto)
 * [nerve](https://github.com/PaytmLabs/nerve)
+* [Dark-Moon](https://github.com/ASCIT31/Dark-Moon)
 * [Nuclei](https://github.com/projectdiscovery/nuclei)
 * [Automatic API Attack Tool](https://github.com/imperva/automatic-api-attack-tool)
 * [Wapiti](https://github.com/wapiti-scanner/wapiti)
