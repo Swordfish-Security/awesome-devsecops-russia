@@ -29,6 +29,7 @@
    * [Безопасность Kubernetes](#безопасность-kubernetes)
    * [Container Runtime](#container-runtime)
    * [Коммерческие комплексные решения Cloud Native Security Platform](#коммерческие-комплексные-решения-cloud-native-security-platform)
+   * [Безопасность MCP](#mcp-security)
    * [Runtime Security](#runtime-security)
    * [IAST](#iast)
    * [Fuzzing](#fuzzing)
@@ -342,6 +343,11 @@
 * [McAfee Container Security](https://www.mcafee.com/enterprise/en-us/products/mvision-cloud/container-security.html)
 * [TrendMicro CloudOne](https://www.trendmicro.com/en_us/business/products/hybrid-cloud/cloud-one-container-image-security.html)
 * [Qualys Container Security](https://www.qualys.com/apps/container-security/)
+
+### <a id="mcp-security"></a>Безопасность MCP
+
+#### Бесплатные / Open-source
+* [RugSnare](https://github.com/Paraphern/rugsnare) — проверка изменений описаний и схем инструментов MCP в CI относительно утверждённой версии.
 
 ### Runtime Security 
 Инструменты для проверки веб-приложений в Runtime
